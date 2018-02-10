@@ -1,0 +1,122 @@
+Welcome to the labmod17_ex2 wiki!
+
+STRUTTURA PRINCIPALE
+
+Per la modellazione dello scaffale YPPERLIG sono partita con il modellare i diversi componenti. Per rappresentare le gambe dello scaffale creo un box di dimensioni 4x90x3 cm, dopodichè creo un secondo box di 4x3x29 per realizzare l'altro listello.
+
+!https://github.com/veronicasuriano/labmod17_ex2/blob/master/img/tutorial/Screenshot%20(13).png!
+
+Sempre con il comando box creo il listello per completare il piano superficiale orizzontale di 10x3x120.
+
+!https://github.com/veronicasuriano/labmod17_ex2/blob/master/img/tutorial/Screenshot%20(14).png!
+
+!https://github.com/veronicasuriano/labmod17_ex2/blob/master/img/tutorial/Screenshot%20(15).png!
+
+Seleziono i miei box creati e li converto in editable poly, sotto il comando polygons in alto a sinistra seleziono swift pool e ne aggiungo 4 per ogni buco che devo creare,con polygons seleziono il quadratino che si viene a crere dall'intersezione delle  4 linee.
+
+!https://github.com/veronicasuriano/labmod17_ex2/blob/master/img/tutorial/Screenshot%20(20).png!
+
+Lo estrudo verso il basso con il comando Extrude tra le opzioni nella Modifier List .
+
+!https://github.com/veronicasuriano/labmod17_ex2/blob/master/img/tutorial/Screenshot%20(22).png!
+
+Questo processo lo utilizzo per tutti i componenti.
+
+!https://github.com/veronicasuriano/labmod17_ex2/blob/master/img/tutorial/Screenshot%20(25).png!
+
+Attivo il comando turbosmooth e seleziono Smoothing Groups.
+
+!https://github.com/veronicasuriano/labmod17_ex2/blob/master/img/tutorial/Screenshot%20(28).png!
+
+PICCOLE COMPONENTI
+
+CORPO DELLA VITA
+
+Per realizzare il corpo della vite sono partita da una spirale (Helix) selezionandola dal menu degli Object Type. 
+Mantengo lo stesso parametro di Radius 1 e Radius 2 ed il numero di giri pari.
+
+!https://github.com/veronicasuriano/labmod17_ex2/blob/master/img/tutorial/Screenshot%20(29).png!
+
+Estrudo la spirale mantenendo come riferimento l'immagine reale.
+
+!https://github.com/veronicasuriano/labmod17_ex2/blob/master/img/tutorial/Screenshot%20(30).png!
+
+Successivamente seleziono Edit Poly come metodo di modifica e poi Edges, seleziono i bordi delle facce che terminano la spirale che dovrò unire con il comando Bridge.
+
+!https://github.com/veronicasuriano/labmod17_ex2/blob/master/img/tutorial/Screenshot%20(31).png!
+
+!https://github.com/veronicasuriano/labmod17_ex2/blob/master/img/tutorial/Screenshot%20(33).png!
+
+Con il comando Border seleziono l'interno della spirale e deseleziono le facce create con Bridge.
+Seleziono l'intera figura con Edit Poly, attivo Element e seleziono il comando Flip che mi permette automaticamente di estrudere la figura in modo corretto.
+
+!https://github.com/veronicasuriano/labmod17_ex2/blob/master/img/tutorial/Screenshot%20(34).png!
+
+Con Polygon seleziono l'estrusione della spirale che si è creata lasciando deselezionati sia gli ultimi due tasselli che i primi due. 
+
+!https://github.com/veronicasuriano/labmod17_ex2/blob/master/img/tutorial/Screenshot%20(37).png!
+
+Sotto Polygon  seleziono il comando Bevel, inserisco i parametri cercando di mantenere una proporzione adeguata.
+
+!https://github.com/veronicasuriano/labmod17_ex2/blob/master/img/tutorial/Screenshot%20(38).png!
+
+Attivo Border e seleziono il comando Align riferito all'asse Z per allineare la figura nella parte superiore ed inferiore.
+
+!https://github.com/veronicasuriano/labmod17_ex2/blob/master/img/tutorial/Screenshot%20(39).png!
+Questo corpo l'ho utilizzato come base per entrambi le viti per poi adattandorlo ad ognuna di esse con il comando Scale.
+
+TESTA DELLA VITE 103095
+
+Sono partita da un cilindro con 40 Sides
+
+!https://github.com/veronicasuriano/labmod17_ex2/blob/master/img/tutorial/Screenshot%20(42).png!
+
+Seleziono il comando Edit Poly e con Polygon seleziono la faccia superiore ed inferiore, applico il comando Inset con valore 2.
+
+!https://github.com/veronicasuriano/labmod17_ex2/blob/master/img/tutorial/Screenshot%20(44).png!
+
+Con Vertex seleziono un vertice si ed uno no, i punti devono essere selezionati sia nella parte superiore che inferiore e devono essere sullo stesso Edge. Poi con il comando Scale riduco fino ad ottenere la scanalatura.
+
+!https://github.com/veronicasuriano/labmod17_ex2/blob/master/img/tutorial/Screenshot%20(45).png!
+
+Seleziono con Polygon e vado ad adoperare il comando Bevel con un valore di estrusione sulla faccia circolare superiore ed inferiore.
+
+!https://github.com/veronicasuriano/labmod17_ex2/blob/master/img/tutorial/Screenshot%20(46).png!
+
+TESTA DELLA VITE 110078
+
+Inizio la modellazione creando un cilindro.
+
+!https://github.com/veronicasuriano/labmod17_ex2/blob/master/img/tutorial/Screenshot%20(47).png!
+
+Modifico il cilindro con il comando Scale.
+
+!https://github.com/veronicasuriano/labmod17_ex2/blob/master/img/tutorial/Screenshot%20(48).png!
+
+Seleziono con Polygon la faccia inferiore e la estrudo
+
+https://github.com/veronicasuriano/labmod17_ex2/blob/master/img/tutorial/Screenshot%20(50).png!
+
+Selezione con Polygon la faccia superiore ed inserisco al centro di essa un vertice con Insert Vertex e automaticamente si creeranno degli edges.
+
+!https://github.com/veronicasuriano/labmod17_ex2/blob/master/img/tutorial/Screenshot%20(55).png!
+
+Eliminno gli edges che non mi servono con Remove, mantenendone solo 4 che formano un croce.
+
+!https://github.com/veronicasuriano/labmod17_ex2/blob/master/img/tutorial/Screenshot%20(56).png!
+
+Uso come metodo di selezione Vertex e creo con il comando Connect gli edges che unirà le diagonali del quadrato.
+
+!https://github.com/veronicasuriano/labmod17_ex2/blob/master/img/tutorial/Screenshot%20(57).png!
+
+Con Polygon seleziono il quadrato creato e lo estrudo verso il basso con il comando Extrude.
+
+Risultato vite 110078
+
+!https://github.com/veronicasuriano/labmod17_ex2/blob/master/img/tutorial/Screenshot%20(63).png!
+
+Risultato vite 103095
+
+!https://github.com/veronicasuriano/labmod17_ex2/blob/master/img/tutorial/Screenshot%20(64).png!
+
+
